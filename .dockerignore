@@ -6,3 +6,4 @@ node_modules
 *.mp4
 *.mov
 !web/*.mp4
+stock/
