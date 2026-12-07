@@ -1,0 +1,30 @@
+Sticky local backup — December 7, 2026
+
+This encrypted archive includes .env, all .data files (including the PostgreSQL
+15 database, generated media, caches and logs), and the local .DS_Store file.
+Source code and source videos are tracked elsewhere in this repository.
+node_modules is regenerable with npm ci and is intentionally omitted.
+
+1. Clone https://github.com/cyberchai/Sticky.git on the new computer.
+2. Download sticky-recovery-password.txt from the email sent to chaira@asaply.ai.
+   Keep that file outside the repository; never commit it.
+3. From the repository root, run:
+   bash migration/2026-12-07-sticky/restore-local.sh /absolute/path/to/sticky-recovery-password.txt
+4. Run npm ci. Follow README.md to run Sticky.
+
+Restoration overwrites local .env/.data files; use a fresh clone or supply an
+empty destination directory as the second argument to restore-local.sh.
+A portable SQL export is restored to .data/postgres-logical.sql. On a fresh
+PostgreSQL installation, import it with psql as a database superuser. This
+provides a cross-platform alternative to using the physical cluster files.
+
+The database was shut down cleanly before capture. This is a physical PostgreSQL
+15 cluster backup; use a compatible PostgreSQL 15 installation to open it. Cross-
+architecture/platform database migration may require a logical dump from a
+compatible PostgreSQL 15 installation. The project source and media do not have
+that platform dependency.
+
+Encryption: OpenSSL AES-256-CBC, PBKDF2 SHA-256, 200000 iterations, random password.
+SHA256SUMS verifies the encrypted pieces before decryption. The password was
+emailed separately and is not committed. The encrypted backup is excluded from
+Docker builds so it does not change the running application.

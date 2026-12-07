@@ -7,3 +7,4 @@ node_modules
 *.mov
 !web/*.mp4
 stock/
+migration/

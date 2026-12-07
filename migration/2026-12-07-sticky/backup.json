@@ -1,0 +1,28 @@
+{
+  "format": "tar.gz encrypted with OpenSSL AES-256-CBC, PBKDF2 SHA-256, 200000 iterations",
+  "created": "2026-12-07",
+  "includes": [
+    ".data",
+    ".env",
+    ".DS_Store"
+  ],
+  "file_count": 2344,
+  "encrypted_sha256": "9cce66284c62dddf0574cad06bdcdc479b41228c6d5c0604e426638bb29c68bb",
+  "parts": [
+    {
+      "file": "sticky-local.tar.gz.enc.part000",
+      "size": 47185920,
+      "sha256": "95971cbb63c8484d1882dfcf53e919a49643f253d046332160eec9f37544d792"
+    },
+    {
+      "file": "sticky-local.tar.gz.enc.part001",
+      "size": 47185920,
+      "sha256": "9755e042879f354a12598c4d4735e2fd025a02b42cdc8fd88562a138fca18628"
+    },
+    {
+      "file": "sticky-local.tar.gz.enc.part002",
+      "size": 45932352,
+      "sha256": "6a03887708b2d77dea2d16d123adcb95179238badf199e3d626fbdb5df02509e"
+    }
+  ]
+}
